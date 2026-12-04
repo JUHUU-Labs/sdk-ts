@@ -6770,6 +6770,7 @@ export namespace JUHUU {
       copyright: string | null;
       managementUserCreateable: boolean;
       searchEnabled: boolean; // whether the map search is offered in this app
+      helpVideosEnabled: boolean; // whether the "Help Videos" button (links to JUHUU Docs) is shown under Contact & Help
       buddyEnabled: boolean; // whether the JUHUU Buddy phone agent answers for this app
       buddyAgentId: string | null; // the ElevenLabs agent of this app's JUHUU Buddy
       feedbackPromptEnabled: boolean; // whether users are asked for app feedback after their third session
@@ -6845,6 +6846,7 @@ export namespace JUHUU {
         privacyUrl?: string | null;
         copyright?: string | null;
         searchEnabled?: boolean;
+        helpVideosEnabled?: boolean;
         buddyEnabled?: boolean;
         buddyAgentId?: string | null;
         feedbackPromptEnabled?: boolean;
