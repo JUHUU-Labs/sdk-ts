@@ -102,6 +102,7 @@ export default class ApplicationsService extends Service {
           homescreenName: ApplicationUpdateParams.homescreenName,
           slug: ApplicationUpdateParams.slug,
           searchEnabled: ApplicationUpdateParams.searchEnabled,
+          helpVideosEnabled: ApplicationUpdateParams.helpVideosEnabled,
           buddyEnabled: ApplicationUpdateParams.buddyEnabled,
           buddyAgentId: ApplicationUpdateParams.buddyAgentId,
           feedbackPromptEnabled: ApplicationUpdateParams.feedbackPromptEnabled,
