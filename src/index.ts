@@ -2429,6 +2429,8 @@ export namespace JUHUU {
       agreement: PropertyAgreement;
 
       quickActionArray: QuickAction[];
+
+      buddyEnabled: boolean; // whether JUHUU Buddy (phone agent) may help with this property's locations and report problems for them
     };
 
     export namespace Create {
@@ -2590,6 +2592,7 @@ export namespace JUHUU {
         emailSignature?: string;
         taxCodeArray?: TaxCode[];
         quickActionArray?: QuickAction[];
+        buddyEnabled?: boolean;
       };
 
       export type Options = JUHUU.RequestOptions;
