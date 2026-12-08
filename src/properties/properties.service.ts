@@ -111,6 +111,7 @@ export default class PropertiesService extends Service {
           payoutCurrencyCode : PropertyUpdateParams.payoutCurrencyCode,
           invoiceNumberPrefix : PropertyUpdateParams.invoiceNumberPrefix,
           quickActionArray: PropertyUpdateParams.quickActionArray,
+          buddyEnabled: PropertyUpdateParams.buddyEnabled,
         },
         authenticationNotOptional: true,
       },
