@@ -106,6 +106,7 @@ export default class ApplicationsService extends Service {
           buddyEnabled: ApplicationUpdateParams.buddyEnabled,
           buddyAgentId: ApplicationUpdateParams.buddyAgentId,
           feedbackPromptEnabled: ApplicationUpdateParams.feedbackPromptEnabled,
+          licensePlatesEnabled: ApplicationUpdateParams.licensePlatesEnabled,
           feedbackPromptVersion: ApplicationUpdateParams.feedbackPromptVersion,
           mainQuickActionArray: ApplicationUpdateParams.mainQuickActionArray,
         },
