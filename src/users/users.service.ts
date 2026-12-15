@@ -73,6 +73,21 @@ export default class UsersService extends Service {
     );
   }
 
+  async paymentMethodCount(
+    UserPaymentMethodCountParams: JUHUU.User.PaymentMethodCount.Params,
+    UserPaymentMethodCountOptions?: JUHUU.User.PaymentMethodCount.Options,
+  ): Promise<JUHUU.HttpResponse<JUHUU.User.PaymentMethodCount.Response>> {
+    return await super.sendRequest<JUHUU.User.PaymentMethodCount.Response>(
+      {
+        method: "GET",
+        url: "users/" + UserPaymentMethodCountParams.userId + "/paymentMethodCount",
+        body: undefined,
+        authenticationNotOptional: true,
+      },
+      UserPaymentMethodCountOptions,
+    );
+  }
+
   async list(
     UserListParams: JUHUU.User.List.Params,
     UserListOptions?: JUHUU.User.List.Options,

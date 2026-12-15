@@ -1001,6 +1001,18 @@ export namespace JUHUU {
       };
     }
 
+    export namespace PaymentMethodCount {
+      export type Params = {
+        userId: string;
+      };
+
+      export type Options = JUHUU.RequestOptions;
+
+      export type Response = {
+        count: number; // number of valid (off-session capable, non-expired) payment methods
+      };
+    }
+
     export namespace RegisterEmailPassword {
       export type Params = {
         password: string;
@@ -4957,9 +4969,12 @@ export namespace JUHUU {
   export namespace LicensePlate {
     export type Object = {
       id: string;
+      version: number;
       readonly object: "licensePlate";
+      readonly objectType: "dto";
+      createdAt: Date;
       userId: string | null;
-      name: string;
+      name: string; // the license plate, normalized by the API (uppercase, single spaces)
     };
 
     export namespace Create {
@@ -5026,7 +5041,9 @@ export namespace JUHUU {
 
       export type Options = JUHUU.RequestOptions;
 
-      export type Response = JUHUU.LicensePlate.Object;
+      export type Response = {
+        licensePlate: JUHUU.LicensePlate.Object;
+      };
     }
   }
 
@@ -6777,6 +6794,7 @@ export namespace JUHUU {
       buddyEnabled: boolean; // whether the JUHUU Buddy phone agent answers for this app
       buddyAgentId: string | null; // the ElevenLabs agent of this app's JUHUU Buddy
       feedbackPromptEnabled: boolean; // whether users are asked for app feedback after their third session
+      licensePlatesEnabled: boolean; // whether users can manage their license plates in the account section of this app
       feedbackPromptVersion: number; // bump to ask users who already answered the feedback prompt again
       mainQuickActionArray: QuickAction[]; // extra buttons in the home toolbar
     };
@@ -6853,6 +6871,7 @@ export namespace JUHUU {
         buddyEnabled?: boolean;
         buddyAgentId?: string | null;
         feedbackPromptEnabled?: boolean;
+        licensePlatesEnabled?: boolean;
         feedbackPromptVersion?: number;
         mainQuickActionArray?: QuickAction[];
       };

@@ -47,7 +47,7 @@ export default class LicensePlatesService extends Service {
         method: "GET",
         url: "licensePlates?" + queryArray.join("&"),
         body: undefined,
-        authenticationNotOptional: false,
+        authenticationNotOptional: true,
       },
       options
     );
@@ -64,7 +64,7 @@ export default class LicensePlatesService extends Service {
         method: "GET",
         url: "licensePlates/" + params.licensePlateId + "?" + queryArray.join("&"),
         body: undefined,
-        authenticationNotOptional: false,
+        authenticationNotOptional: true,
       },
       options
     );
