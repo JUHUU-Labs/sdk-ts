@@ -4975,12 +4975,14 @@ export namespace JUHUU {
       createdAt: Date;
       userId: string | null;
       name: string; // the license plate, normalized by the API (uppercase, single spaces)
+      confirmedAt: Date | null; // when the user confirmed that the license plate is correct, null if the current name was never confirmed
     };
 
     export namespace Create {
       export type Params = {
         userId?: string | null;
         name: string;
+        confirmed?: boolean; // whether the user confirmed that the license plate is correct, the API then sets confirmedAt
       };
 
       export type Options = JUHUU.RequestOptions;

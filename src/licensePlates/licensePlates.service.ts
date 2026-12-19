@@ -17,6 +17,7 @@ export default class LicensePlatesService extends Service {
         body: {
           userId: params.userId,
           name: params.name,
+          confirmed: params.confirmed,
         },
         authenticationNotOptional: true,
       },
